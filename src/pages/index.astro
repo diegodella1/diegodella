@@ -8,12 +8,12 @@ import { siteData } from '../lib/site';
 const site=await siteData();
 const ideas=['occlusion-bias','origin-gravity','the-last-human-impression'].map(slug=>site.writing.find(a=>a.slug===slug)!);
 const products=[
+ ['AgentNews','https://agentnews.diegodella.ar/','News & publishing · AI digests','Personalized Telegram news digests and source-backed answers drawn from a publisher’s own reporting.'],
+ ['XPoster','https://xposter.diegodella.ar/','Editorial operations · Live news','Monitors authorized streams and sources, detects events, and prepares evidence-linked drafts for human review.'],
  ['PRICEB.TC','https://priceb.tc/','Live data · Broadcast graphics','Creates free live Bitcoin price widgets for websites and transparent OBS overlays in more than 160 fiat currencies.'],
- ['Broadcast Control Room','https://broadcast-planner.diegodella.ar/','Editorial operations','Plans the broadcast day, prepares media, catches schedule risk, and sends protected browser playout into OBS or vMix.'],
  ['Intelligenz','https://intelligenz.diegodella.ar/','AI agent · Editorial research',"Turns monitored sources into daily briefs ranked against each leader’s goals, risks, actors, and opportunities."],
  ['LiveOverlay','https://liveoverlay.diegodella.ar/','Live media · Audience interaction','Controls QR codes, polls, tickers, lower thirds, sponsors, and more from a single OBS Browser Source.'],
- ['F1 Race Monitor','https://github.com/diegodella1/f1-race-monitor','Sim racing · Live telemetry','A local-first race engineer for EA SPORTS F1 25, with live timing, strategy, race radio, and car health on a phone or tablet beside the wheel.'],
- ['DecisionOS','https://audience.diegodella.ar/','Audience research · Product strategy','Uses synthetic focus groups to surface objections and turn a product proposal into next experiments before building or launching.']
+ ['F1 Race Monitor','https://github.com/diegodella1/f1-race-monitor','Sim racing · Live telemetry','A local-first race engineer for EA SPORTS F1 25, with live timing, strategy, race radio, and car health on a phone or tablet beside the wheel.']
 ];
 ---
 <SiteLayout page="index">
@@ -40,7 +40,7 @@ const products=[
 <section class="home-shell home-section" id="artifacts">
 <span id="routes-title" class="anchor-alias" aria-hidden="true"></span><SectionHeading title="Products"><p>Agents, broadcast tooling, research interfaces, and small tools you can try.</p></SectionHeading>
 <div class="feature-grid product-grid">{products.map(([title,href,label,description],i)=><FeatureCard href={href} title={title} action={href.includes("github.com") ? "View repository" : "Open tool"} label={label} accent={i%2?'lime':'orange'}><p>{description}</p></FeatureCard>)}</div>
-<p class="section-more"><a href="about.html#products">Explore all current projects</a> · <a href="ai-media.html">AI &amp; Media</a> · <a href="developers.html">Developer portal</a></p>
+<p class="section-more"><a href="products.html">Explore all products</a> · <a href="ai-media.html">AI &amp; Media</a> · <a href="developers.html">Developer portal</a></p>
 </section>
 <section class="home-shell home-section" id="track-record">
 <span id="proof-title" class="anchor-alias" aria-hidden="true"></span><SectionHeading title="Posta & Roxom TV"><p>What I worked on, the decisions involved, and what changed.</p></SectionHeading>

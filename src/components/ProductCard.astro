@@ -1,0 +1,36 @@
+---
+import type { Product } from '../lib/products';
+import { statusTone } from '../lib/products';
+interface Props { product: Product }
+const { product } = Astro.props;
+const tone = statusTone(product.status);
+const hasWebsite = Boolean(product.website) && product.status !== 'Paused';
+const hasSource = Boolean(product.source);
+---
+<article
+  class="product-card"
+  id={product.id}
+  aria-labelledby={`${product.id}-title`}
+  data-tone={tone}
+  data-has-website={hasWebsite ? 'true' : 'false'}
+  data-has-source={hasSource ? 'true' : 'false'}
+>
+  <div class="product-card-heading">
+    <h3 id={`${product.id}-title`}><a href={`#${product.id}`}>{product.name}</a></h3>
+    <span class={`product-status product-status--${tone}`}>{product.status}</span>
+  </div>
+  <p class="product-description">{product.description}</p>
+  <p class="product-application"><span>Commercial applications</span>{product.commercial}</p>
+  <details class="product-disclosure">
+    <summary>Audience &amp; problem</summary>
+    <dl class="product-details">
+      <div><dt>For</dt><dd>{product.audience}</dd></div>
+      <div><dt>The problem</dt><dd>{product.problem}</dd></div>
+    </dl>
+  </details>
+  <div class="product-links" aria-label={`${product.name} links`}>
+    {product.website && <a class="product-link-primary" href={product.website} target="_blank" rel="noopener noreferrer">Visit product <span aria-hidden="true">↗</span><span class="sr-only">: {product.name}</span></a>}
+    {product.source && <a href={product.source} target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span><span class="sr-only">: {product.name}</span></a>}
+    <a class="product-link-discuss" href="contact.html" data-open-contact data-contact-mode="conversation">Discuss an application<span class="sr-only">: {product.name}</span></a>
+  </div>
+</article>

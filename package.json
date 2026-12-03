@@ -17,6 +17,7 @@
     "test:authoring": "node scripts/test-authoring.mjs",
     "smoke:discovery": "node scripts/smoke-discovery.mjs",
     "test:browser": "node scripts/test-browser.mjs",
+    "test:products": "node scripts/test-products-browser.mjs",
     "validate:editorial": "node scripts/validate-editorial.mjs"
   },
   "dependencies": {

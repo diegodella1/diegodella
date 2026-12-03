@@ -12,3 +12,5 @@
 
 @import url("styles/fonts.css?v=20261006xpost5") layer(design);
 @import url("styles/design.css?v=20261006xpost5") layer(design);
+
+@import url("styles/footer.css?v=20261102products2") layer(design);

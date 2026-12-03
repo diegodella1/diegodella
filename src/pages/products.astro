@@ -1,0 +1,99 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ProductCategoryIcon from '../components/ProductCategoryIcon.astro';
+import { categories, products, cases, liveProductCount, sourceProductCount } from '../lib/products';
+---
+<SiteLayout page="products">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="top-bar"><span>Products</span><span>Media · Tools · Experiences</span></div>
+  <Navigation />
+  <main id="main-content">
+    <header class="nm-page-hero products-hero">
+      <div class="products-hero-copy">
+        <h1>Products built around real problems.</h1>
+        <p class="products-hero-lede">Editorial systems, broadcast tools, research interfaces, and interactive experiments. Live tools appear first in each group—explore what each one does, who it serves, and where it could fit your operation.</p>
+        <p class="products-stats">{products.length} products · {liveProductCount} live sites &amp; demos · {sourceProductCount} open-source repos · {cases.length} team systems</p>
+        <div class="products-hero-actions">
+          <a class="products-cta-primary" href="contact.html" data-open-contact data-contact-mode="conversation">Discuss a product or application</a>
+          <a class="products-cta-secondary" href="#team-work">Client &amp; team work <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </header>
+    <div class="nm-page-main products-main">
+      <div class="products-browser" data-products-browser>
+        <div class="products-toolbar">
+          <h2>Find the right tool.</h2>
+          <label class="products-search" hidden data-filter-control>
+            <span>Search products</span>
+            <input type="search" id="product-search" placeholder="Try news, OBS, research, F1…" autocomplete="off" aria-controls="product-results" />
+          </label>
+        </div>
+        <div class="products-filters" role="group" aria-label="Filter products by use" hidden data-filter-control>
+          <button type="button" data-product-filter="all" aria-pressed="true" aria-controls="product-results"><ProductCategoryIcon kind="all" /><span><strong>All products</strong><small>Explore the full collection</small></span><span class="category-count">{products.length}</span></button>
+          {categories.map(category => <button type="button" data-product-filter={category.id} aria-pressed="false" aria-controls="product-results"><ProductCategoryIcon kind={category.icon} /><span><strong>{category.name}</strong><small>{category.description}</small></span><span class="category-count">{products.filter(product => product.category === category.id).length}</span></button>)}
+          <button type="button" data-product-filter="team-work" aria-pressed="false" aria-controls="product-results"><ProductCategoryIcon kind="team" /><span><strong>Client &amp; team work</strong><small>Systems built within organizations</small></span><span class="category-count">{cases.length}</span></button>
+        </div>
+        <nav class="products-index" aria-label="Product categories" data-filter-fallback>
+          {categories.map(category => <a href={`#${category.id}`}><span>{category.name}</span><span class="category-count">{products.filter(product => product.category === category.id).length}<span class="sr-only"> products</span></span></a>)}
+          <a href="#team-work"><span>Selected client &amp; team work</span><span class="category-count">{cases.length}<span class="sr-only"> cases</span></span></a>
+        </nav>
+        <div class="products-results-bar" hidden data-filter-control>
+          <p id="product-result-count" role="status" aria-live="polite" aria-atomic="true"></p>
+          <div class="products-availability" role="group" aria-label="Filter by availability">
+            <button type="button" data-availability-filter="all" aria-pressed="true" aria-controls="product-results">All</button>
+            <button type="button" data-availability-filter="live" aria-pressed="false" aria-controls="product-results">Live sites</button>
+            <button type="button" data-availability-filter="source" aria-pressed="false" aria-controls="product-results">Open source</button>
+          </div>
+          <button type="button" class="products-reset-link" data-reset-products>Reset filters</button>
+        </div>
+      </div>
+      <p class="products-note">Some products are open to use; others are prototypes, pilots or private installations. Commercial applications describe possible uses and adaptations, not a promise that every capability is ready to buy.</p>
+      <div id="product-results">
+        {categories.map(category => <section class="product-category" id={category.id} aria-labelledby={`${category.id}-heading`}>
+          <header class="product-category-heading">
+            <h2 id={`${category.id}-heading`}>{category.name}</h2>
+            <p>{category.description}</p>
+          </header>
+          <div class="products-grid">{products.filter(product => product.category === category.id).map(product => <ProductCard product={product} />)}</div>
+        </section>)}
+        <section class="product-category" id="team-work" aria-labelledby="team-heading">
+          <header class="product-category-heading">
+            <h2 id="team-heading">Selected client<br />&amp; team work</h2>
+            <p>Systems, companies, and programs built within organizations. These cases describe my contribution and relevant experience, rather than standalone tools for sale.</p>
+          </header>
+          <div class="team-work-list">{cases.map(item => <article id={item.id}>
+            <h3>{item.name}</h3>
+            <p class="team-role">{item.role}</p>
+            <p class="team-description">{item.description}</p>
+            <dl><dt>Potential applications</dt><dd>{item.commercial}</dd></dl>
+            <a class="team-case-link" href={item.url}>{item.label} <span aria-hidden="true">↗</span></a>
+          </article>)}</div>
+        </section>
+      </div>
+      <div class="products-empty" hidden>
+        <h2>No matching products.</h2>
+        <p>Try another term, switch availability, or explore the full collection.</p>
+        <button class="products-cta-primary" type="button" data-reset-products>Show all products</button>
+      </div>
+      <section class="products-contact" aria-labelledby="products-contact-title">
+        <h2 id="products-contact-title">Something here fits<br />what you need?</h2>
+        <div>
+          <p>Tell me which product caught your attention, who would use it, and what needs to work differently. We can discuss an implementation, an adaptation, or a new tool built around your workflow.</p>
+          <div class="products-contact-actions">
+            <a class="products-cta-primary" href="contact.html" data-open-contact data-contact-mode="conversation">Start a conversation</a>
+            <a class="products-cta-secondary" href="consulting.html">Explore consulting</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <Footer />
+</SiteLayout>
+
+<script>
+  import { initializeProductsBrowser } from '../lib/products-browser';
+  initializeProductsBrowser();
+</script>

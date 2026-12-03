@@ -1,0 +1,515 @@
+{
+  "categories": [
+    {
+      "id": "editorial-ai",
+      "name": "News & publishing",
+      "description": "Monitor sources, prepare stories and reach readers.",
+      "icon": "news"
+    },
+    {
+      "id": "broadcast-live",
+      "name": "Broadcast & live",
+      "description": "Run shows, channels, graphics and screens.",
+      "icon": "broadcast"
+    },
+    {
+      "id": "research-decisions",
+      "name": "Research & intelligence",
+      "description": "Explore evidence, audiences and opportunities.",
+      "icon": "research"
+    },
+    {
+      "id": "marketing-productivity",
+      "name": "Business & workflow",
+      "description": "Support campaigns, teams and everyday work.",
+      "icon": "workflow"
+    },
+    {
+      "id": "markets-finance",
+      "name": "Markets & finance",
+      "description": "Follow market data and test investment ideas.",
+      "icon": "markets"
+    },
+    {
+      "id": "audience-games",
+      "name": "Sports & play",
+      "description": "Build participation through games and companions.",
+      "icon": "play"
+    }
+  ],
+  "products": [
+    {
+      "id": "agentnews",
+      "name": "AgentNews",
+      "category": "editorial-ai",
+      "description": "Personalized Telegram news digests and source-backed answers drawn from a publisher’s own reporting.",
+      "audience": "Publishers and membership teams",
+      "problem": "Keeps a publication’s reporting useful between visits to its website.",
+      "commercial": "Reader subscriptions, personalized distribution and contextual sponsorship programs.",
+      "status": "Demo available",
+      "website": "https://agentnews.diegodella.ar/"
+    },
+    {
+      "id": "agenda-radar",
+      "name": "Agenda Radar",
+      "category": "editorial-ai",
+      "description": "Monitors sources, groups events and compares a newsroom’s coverage with reference outlets.",
+      "audience": "Editors and newsroom leaders",
+      "problem": "Makes coverage gaps and editorial decisions easier to review.",
+      "commercial": "An installed editorial monitoring and planning system for individual newsrooms.",
+      "status": "Pilot"
+    },
+    {
+      "id": "chango",
+      "name": "Chango",
+      "category": "marketing-productivity",
+      "description": "A self-hosted AI agent with tools, memory and messaging interfaces, designed to run on a small computer.",
+      "audience": "Builders and small operational teams",
+      "problem": "Brings recurring assistant tasks into one persistent workflow.",
+      "commercial": "Custom internal assistants and supervised workflow automation.",
+      "status": "Experimental",
+      "source": "https://github.com/diegodella1/Chango-Assistant"
+    },
+    {
+      "id": "desk",
+      "name": "DESK",
+      "category": "editorial-ai",
+      "description": "An AI-assisted editorial workspace for monitoring sources, reviewing proposed posts and recording editorial feedback.",
+      "audience": "Communications teams and publishers",
+      "problem": "Connects detection, evidence, approval and editorial learning.",
+      "commercial": "A dedicated editorial installation tailored to one organization’s sources and voice.",
+      "status": "Preproduction"
+    },
+    {
+      "id": "intelligenz",
+      "name": "Intelligenz",
+      "category": "research-decisions",
+      "description": "Turns monitored sources into daily briefs ranked against a leader’s goals, risks, actors and opportunities.",
+      "audience": "Leaders, analysts and editorial teams",
+      "problem": "Reduces the work of deciding which developments deserve attention.",
+      "commercial": "Custom intelligence briefs and monitoring workflows for organizations.",
+      "status": "Access by inquiry",
+      "website": "https://intelligenz.diegodella.ar/"
+    },
+    {
+      "id": "linkedin-presence",
+      "name": "LinkedIn Presence Agents",
+      "category": "marketing-productivity",
+      "description": "Studies a person’s writing and post metrics to propose content consistent with their voice.",
+      "audience": "Founders and communications teams",
+      "problem": "Makes recurring publishing easier without losing editorial judgment.",
+      "commercial": "A managed executive-content workflow with human review.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/linkedin-presence-agents"
+    },
+    {
+      "id": "xposter",
+      "name": "XPoster",
+      "category": "editorial-ai",
+      "description": "Monitors authorized streams and sources, detects events and prepares evidence-linked drafts for human review.",
+      "audience": "Newsrooms and live editorial teams",
+      "problem": "Shortens the path from a relevant moment to a reviewable draft.",
+      "commercial": "Editorial monitoring desks for live coverage, specialist publications and communications teams.",
+      "status": "Access by inquiry",
+      "website": "https://xposter.diegodella.ar/"
+    },
+    {
+      "id": "background-clima",
+      "name": "Background Clima",
+      "category": "broadcast-live",
+      "description": "Rotates live city views alongside current weather information.",
+      "audience": "Producers and venue operators",
+      "problem": "Supplies an ambient visual feed without repeated manual switching.",
+      "commercial": "Branded venue displays and broadcast background feeds, subject to source permissions.",
+      "status": "Prototype"
+    },
+    {
+      "id": "broadcast-control-room",
+      "name": "Broadcast Control Room",
+      "category": "broadcast-live",
+      "description": "Plans broadcast schedules, prepares media, checks schedule risk and sends browser playout into OBS or vMix.",
+      "audience": "Small broadcasters and production teams",
+      "problem": "Connects daily scheduling with the operator’s live workflow.",
+      "commercial": "Installation and adaptation for recurring shows, digital channels and internal broadcasts.",
+      "status": "Paused",
+      "source": "https://github.com/diegodella1/Broadcast-Planner"
+    },
+    {
+      "id": "digsign",
+      "name": "DigSign",
+      "category": "broadcast-live",
+      "description": "Organizes media, playlists, screen assignments and playback monitoring in a digital signage control room.",
+      "audience": "Brands, franchises, agencies and venues",
+      "problem": "Keeps multiple screen loops organized and recoverable.",
+      "commercial": "Managed signage installations for retail networks, events and branded spaces.",
+      "status": "Operator-led access",
+      "website": "https://digsign.diegodella.ar/",
+      "source": "https://github.com/diegodella1/dig-sign"
+    },
+    {
+      "id": "hermes-radio",
+      "name": "Hermes Radio",
+      "category": "broadcast-live",
+      "description": "Combines a local music library with generated weather and news breaks in a continuous radio stream.",
+      "audience": "Independent broadcasters and audio producers",
+      "problem": "Automates recurring radio segments around a programmed library.",
+      "commercial": "Custom radio pilots and branded audio channels using appropriately licensed material.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/hermestv"
+    },
+    {
+      "id": "liveoverlay",
+      "name": "LiveOverlay",
+      "category": "broadcast-live",
+      "description": "Controls graphics, polls, QR codes, tickers and sponsor layers through a single OBS Browser Source.",
+      "audience": "Streamers, event producers and media teams",
+      "problem": "Reduces the number of separate tools needed for on-air graphics.",
+      "commercial": "Branded live-production packages and audience-interaction setups.",
+      "status": "Private beta",
+      "website": "https://liveoverlay.diegodella.ar/"
+    },
+    {
+      "id": "opendirector",
+      "name": "OpenDirector",
+      "category": "broadcast-live",
+      "description": "Connects rundowns, vMix control, media preparation and a browser prompter on a self-hosted server.",
+      "audience": "Small productions, education labs and streaming teams",
+      "problem": "Connects producers, technical operators and on-camera talent.",
+      "commercial": "Production-system installation, training and workflow customization.",
+      "status": "Source available",
+      "source": "https://github.com/diegodella1/opendirector"
+    },
+    {
+      "id": "pricebtc",
+      "name": "PRICEB.TC",
+      "category": "broadcast-live",
+      "description": "Creates live Bitcoin price widgets and transparent broadcast overlays with fiat conversion.",
+      "audience": "Financial publishers and streamers",
+      "problem": "Makes market data easy to place inside a site or broadcast.",
+      "commercial": "Custom market-data displays, branded overlays and production integrations.",
+      "status": "Public product",
+      "website": "https://priceb.tc/",
+      "source": "https://github.com/diegodella1/pricebtc"
+    },
+    {
+      "id": "signal",
+      "name": "SIGNAL",
+      "category": "broadcast-live",
+      "description": "A continuous browser broadcast combining independent music, visual culture and source-led news.",
+      "audience": "Listeners, cultural publishers and media brands",
+      "problem": "Combines programming and discovery in one continuous experience.",
+      "commercial": "Curated cultural channels and branded programming with cleared content rights.",
+      "status": "Paused",
+      "source": "https://github.com/diegodella1/signal"
+    },
+    {
+      "id": "telepro",
+      "name": "telePRO",
+      "category": "broadcast-live",
+      "description": "A collaborative browser teleprompter with synchronized scripts, role-based rooms and producer signals.",
+      "audience": "Presenters and live-production teams",
+      "problem": "Keeps scripts and delivery coordinated across devices.",
+      "commercial": "Remote production kits, studio installations and presenter workflows.",
+      "status": "Product site",
+      "website": "https://teleprompter.diegodella.ar/",
+      "source": "https://github.com/diegodella1/teleprompter"
+    },
+    {
+      "id": "autofocus",
+      "name": "AutoFocus",
+      "category": "research-decisions",
+      "description": "A prototype interface for evaluating questions and uploaded material against selected synthetic audiences.",
+      "audience": "Product and marketing teams",
+      "problem": "Makes audience assumptions available for early exploration.",
+      "commercial": "Facilitated concept reviews that generate hypotheses for real-world testing.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/autofocus"
+    },
+    {
+      "id": "decisionos",
+      "name": "DecisionOS",
+      "category": "research-decisions",
+      "description": "Runs reviewable synthetic focus groups and turns their responses into hypotheses and next experiments.",
+      "audience": "Product, research and strategy teams",
+      "problem": "Surfaces objections before committing to a product direction.",
+      "commercial": "Facilitated concept exploration and research preparation; synthetic responses are not representative market evidence.",
+      "status": "Paused"
+    },
+    {
+      "id": "easytaciones",
+      "name": "EasyTaciones",
+      "category": "research-decisions",
+      "description": "Collects Argentine public procurement opportunities and supports filtering, prioritization and follow-up.",
+      "audience": "Businesses selling to the Argentine public sector",
+      "problem": "Reduces fragmented tender monitoring.",
+      "commercial": "Tender-intelligence installations and opportunity alerts for suppliers.",
+      "status": "MVP",
+      "source": "https://github.com/diegodella1/propscrap"
+    },
+    {
+      "id": "la-viste",
+      "name": "La Viste",
+      "category": "markets-finance",
+      "description": "Uses conversation, market data and news to create and follow simulated Argentine investment portfolios.",
+      "audience": "Financial educators and people learning about investing",
+      "problem": "Turns an investment thesis into a trackable practice portfolio.",
+      "commercial": "Financial education tools and simulated portfolio experiences using practice money.",
+      "status": "Public product",
+      "website": "https://laviste.diegodella.ar/",
+      "source": "https://github.com/diegodella1/laviste"
+    },
+    {
+      "id": "libra",
+      "name": "LIBRA Document Explorer",
+      "category": "research-decisions",
+      "description": "A document-research interface with search, person-oriented navigation and a timeline.",
+      "audience": "Investigative journalists and researchers",
+      "problem": "Makes a large reporting corpus easier to navigate.",
+      "commercial": "Document exploration tools adapted to a newsroom’s research collection.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/libra"
+    },
+    {
+      "id": "life-match",
+      "name": "Life Match Argentina",
+      "category": "research-decisions",
+      "description": "Compares Argentine cities against lifestyle preferences with explicit trade-offs and confidence levels.",
+      "audience": "People considering relocation and relocation advisers",
+      "problem": "Makes location choices easier to compare on shared criteria.",
+      "commercial": "Relocation decision tools and guided location comparisons.",
+      "status": "Public product",
+      "website": "https://lifearg.diegodella.ar/",
+      "source": "https://github.com/diegodella1/lifearg"
+    },
+    {
+      "id": "nikkei",
+      "name": "Nikkei Market Dashboard",
+      "category": "markets-finance",
+      "description": "A compact dashboard for Japanese market indicators, currency data and selected equities.",
+      "audience": "Financial editorial and production teams",
+      "problem": "Puts a focused set of market readings in one view.",
+      "commercial": "Custom market-monitoring displays and editorial dashboards.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/nikkei"
+    },
+    {
+      "id": "polybot-btc",
+      "name": "PolyBot BTC",
+      "category": "markets-finance",
+      "description": "A research framework for recurring Bitcoin prediction markets, with paper orders, strategy evaluation and risk checks.",
+      "audience": "Developers and quantitative researchers",
+      "problem": "Provides a controlled environment for testing trading-system behavior.",
+      "commercial": "Research tooling, simulation and technical prototyping; no return claims.",
+      "status": "Research prototype",
+      "website": "https://tradingbot.diegodella.ar/",
+      "source": "https://github.com/diegodella1/tradingbot"
+    },
+    {
+      "id": "polybot-experiment",
+      "name": "Polybot Experiment",
+      "category": "markets-finance",
+      "description": "An experimental prediction-market bot using price momentum, order-book signals and risk gates.",
+      "audience": "Trading-system developers",
+      "problem": "Explores automated decision and execution logic.",
+      "commercial": "Technical research and simulation projects requiring independent validation.",
+      "status": "Experimental",
+      "source": "https://github.com/diegodella1/polybot"
+    },
+    {
+      "id": "adpilot",
+      "name": "AdPilot",
+      "category": "marketing-productivity",
+      "description": "Turns a business objective into a reviewable Google Ads campaign proposal, with metrics and AI-assisted analysis.",
+      "audience": "Small businesses and campaign operators",
+      "problem": "Connects campaign planning, review and management.",
+      "commercial": "Campaign-workflow customization and supervised advertising operations.",
+      "status": "MVP",
+      "source": "https://github.com/diegodella1/adpilot"
+    },
+    {
+      "id": "factorybot",
+      "name": "FactoryBot",
+      "category": "marketing-productivity",
+      "description": "A Telegram-based experiment coordinating software ideation, specification and development through agents.",
+      "audience": "Builders experimenting with agent workflows",
+      "problem": "Keeps a multi-step development conversation connected to project state.",
+      "commercial": "Supervised prototyping workflows and internal agent experiments.",
+      "status": "Experimental",
+      "source": "https://github.com/diegodella1/soft-factory"
+    },
+    {
+      "id": "filedrop",
+      "name": "FileDrop",
+      "category": "marketing-productivity",
+      "description": "A self-hosted, authenticated file-management utility with upload and archive handling.",
+      "audience": "Small teams and local server operators",
+      "problem": "Provides browser access to a working file collection.",
+      "commercial": "Internal file-delivery workflows after deployment-specific hardening.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/filedrop"
+    },
+    {
+      "id": "image-composer",
+      "name": "Image Composer",
+      "category": "marketing-productivity",
+      "description": "A browser workspace for composing images.",
+      "audience": "Content and production teams",
+      "problem": "Provides a dedicated interface for preparing visual assets.",
+      "commercial": "Customized image-preparation tools for recurring content formats.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/imagecropper"
+    },
+    {
+      "id": "renamer",
+      "name": "Renamer",
+      "category": "marketing-productivity",
+      "description": "A local-first desktop utility that proposes descriptive filenames for images and PDFs, with reversible changes.",
+      "audience": "Creators, researchers and document-heavy teams",
+      "problem": "Makes poorly named files easier to find and organize.",
+      "commercial": "Desktop workflow customization for asset and document libraries; AI processing depends on configuration.",
+      "status": "Product site",
+      "website": "https://renamer.diegodella.ar/",
+      "source": "https://github.com/diegodella1/naming-police"
+    },
+    {
+      "id": "tiktok-monitor",
+      "name": "TikTok Monitor",
+      "category": "marketing-productivity",
+      "description": "Tracks selected TikTok accounts, recent posts and metrics in a self-hosted dashboard with configurable alerts.",
+      "audience": "Social editors and audience teams",
+      "problem": "Reduces repetitive checks across monitored accounts.",
+      "commercial": "Audience-monitoring dashboards and trend alerts using permitted data sources.",
+      "status": "Source available",
+      "source": "https://github.com/diegodella1/tiktokscrap"
+    },
+    {
+      "id": "cineclue",
+      "name": "CineClue",
+      "category": "audience-games",
+      "description": "A film trivia game with progressive clues, daily challenges and weekly rankings.",
+      "audience": "Film communities and entertainment publishers",
+      "problem": "Builds repeat participation around a shared interest.",
+      "commercial": "Sponsored trivia, publisher games and community engagement experiences.",
+      "status": "Source available",
+      "source": "https://github.com/diegodella1/cineclue-cloud"
+    },
+    {
+      "id": "el-presidente",
+      "name": "El Presidente",
+      "category": "audience-games",
+      "description": "A narrative political simulation where decisions, crises and minigames shape a presidential term.",
+      "audience": "Players and educational or editorial teams",
+      "problem": "Makes consequences and competing priorities playable.",
+      "commercial": "Educational simulations and commissioned interactive editorial experiences.",
+      "status": "Public product",
+      "website": "https://presidente.diegodella.ar/"
+    },
+    {
+      "id": "f1-monitor",
+      "name": "F1 Race Monitor",
+      "category": "audience-games",
+      "description": "A local-first race engineer for EA SPORTS F1 25, with live timing, strategy, race radio and car health.",
+      "audience": "Sim racers and racing communities",
+      "problem": "Turns game telemetry into usable decisions beside the wheel.",
+      "commercial": "Sim-racing companion setups and telemetry experiences for events.",
+      "status": "Source available",
+      "source": "https://github.com/diegodella1/f1-race-monitor"
+    },
+    {
+      "id": "f1-companion",
+      "name": "F1 Race Weekend Companion",
+      "category": "audience-games",
+      "description": "A second-screen racing interface for battles, pace, tyres and strategy context; its documented public mode uses replay data.",
+      "audience": "Motorsport fans and sports publishers",
+      "problem": "Turns timing data into a readable session narrative.",
+      "commercial": "Replay-based editorial explainers and second-screen pilots, with data rights checked for each use.",
+      "status": "Paused",
+      "source": "https://github.com/diegodella1/f1-race-weekend-companion"
+    },
+    {
+      "id": "figus",
+      "name": "Figus",
+      "category": "audience-games",
+      "description": "A sticker-collecting application with album, matching, trading and auction interfaces.",
+      "audience": "Collectors and fan communities",
+      "problem": "Connects collection progress with exchange opportunities.",
+      "commercial": "Community collecting pilots and branded collectible experiences.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/figus"
+    },
+    {
+      "id": "global-pulse",
+      "name": "Global Pulse",
+      "category": "audience-games",
+      "description": "A one-tap mood-sharing experience with daily check-ins, streaks and a world map.",
+      "audience": "Communities and audience teams",
+      "problem": "Turns a brief personal response into shared participation.",
+      "commercial": "Community engagement and opt-in audience pulse experiences; not representative polling.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/mood"
+    },
+    {
+      "id": "matchfeel",
+      "name": "Matchfeel",
+      "category": "audience-games",
+      "description": "A football companion built around match reactions, maps and shareable personal recaps.",
+      "audience": "Football communities and sports publishers",
+      "problem": "Gives viewers a lightweight way to participate during a match.",
+      "commercial": "Sponsored fan experiences and embedded audience-participation pilots.",
+      "status": "Prototype",
+      "source": "https://github.com/diegodella1/mundial"
+    },
+    {
+      "id": "pitwall",
+      "name": "Pitwall",
+      "category": "audience-games",
+      "description": "A personal F1 second screen combining live timing and race context in one view.",
+      "audience": "Motorsport fans and technical enthusiasts",
+      "problem": "Makes live session information easier to follow.",
+      "commercial": "Second-screen interface prototypes; live use depends on authorized data access.",
+      "status": "Private prototype",
+      "website": "https://pitwall.diegodella.ar/"
+    },
+    {
+      "id": "referi",
+      "name": "Referí",
+      "category": "audience-games",
+      "description": "A pocket referee booth for reviewing live football incidents and comparing your decision with the official ruling.",
+      "audience": "Football fans and sports publishers",
+      "problem": "Turns passive viewing into participation around the decisions that matter.",
+      "commercial": "Sponsored match companions and audience-engagement formats for sports media.",
+      "status": "Public product",
+      "website": "https://referi.diegodella.ar/",
+      "source": "https://github.com/diegodella1/referi"
+    }
+  ],
+  "cases": [
+    {
+      "id": "roxom-systems",
+      "name": "Roxom TV — production & publishing systems",
+      "description": "Financial widgets, an editorial news ticker, a network website and remote browser playout tools built for a continuous 24/7 global broadcast operation.",
+      "role": "Founding-team work across media architecture and product operations spanning San Francisco, London, Hong Kong and remote work from Buenos Aires.",
+      "commercial": "Relevant experience for broadcasters and live media teams connecting editorial review, real-time data and distributed production.",
+      "url": "work-roxom.html",
+      "label": "Read the Roxom TV case study"
+    },
+    {
+      "id": "posta-platform",
+      "name": "Posta — podcast network, branded audio & distribution",
+      "description": "Original Spanish-language shows, branded audio formats, audience growth loops and repeatable production operations built before podcasting became an established regional category—later joining PodX.",
+      "role": "Co-founder working across product, marketing, growth, positioning and business development in Buenos Aires and Latin America.",
+      "commercial": "Relevant experience for publishers and brands launching new audio or content formats, commercial packaging and regional distribution.",
+      "url": "work-posta.html",
+      "label": "Read the Posta case study"
+    },
+    {
+      "id": "digital-house",
+      "name": "Digital House — Digital Marketing curriculum & corporate training",
+      "description": "Initial and advanced Digital Marketing curricula, practical assessments, immersion cohorts and in-company training programs designed for teams across Argentina and Brazil.",
+      "role": "Digital Marketing professor (2017–2022) and Academic Content Lead for Argentina and Brazil (2018–2022).",
+      "commercial": "Relevant experience for education programs and organizations designing practical training in digital marketing, content and media product.",
+      "url": "consulting.html",
+      "label": "Explore consulting & workshops"
+    }
+  ]
+}

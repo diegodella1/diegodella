@@ -102,6 +102,7 @@ document.documentElement.setAttribute('data-theme', 'dark');
       '/essays.html': route('writing', 'Writing', '/essays.html', 'Writing', 'Writing', 'hub'),
       '/notes.html': route('archive', 'Start', '/archive.html', 'Hub', 'Notes', 'hub'),
       '/about.html': route('about', 'About', '/about.html', 'About', 'About', 'about'),
+      '/products.html': route('products', 'Products', '/products.html', 'Products', 'Products', 'products'),
       '/work.html': route('work', 'Work', '/work.html', 'Work', 'Work', 'work'),
       '/work-posta.html': route('work', 'Work', '/work.html', 'Case Study', 'Posta', 'case-study'),
       '/work-roxom.html': route('work', 'Work', '/work.html', 'Case Study', 'Roxom TV', 'case-study'),

@@ -110,19 +110,19 @@
   ],
   "pages": {
     "index.html": {
-      "dateModified": "2026-09-18"
+      "dateModified": "2026-12-03"
     },
     "about.html": {
-      "dateModified": "2026-09-18"
+      "dateModified": "2026-12-03"
     },
     "work.html": {
-      "dateModified": "2026-09-18"
+      "dateModified": "2026-12-03"
     },
     "work-posta.html": {
       "dateModified": "2026-09-14"
     },
     "ai-media.html": {
-      "dateModified": "2026-09-14"
+      "dateModified": "2026-12-03"
     },
     "essays.html": {
       "dateModified": "2026-09-14"
@@ -168,6 +168,9 @@
     },
     "consulting.html": {
       "dateModified": "2026-09-18"
+    },
+    "products.html": {
+      "dateModified": "2026-12-03"
     }
   },
   "work": [
@@ -196,6 +199,16 @@
     }
   ],
   "projects": [
+    {
+      "name": "AgentNews",
+      "url": "https://agentnews.diegodella.ar/",
+      "description": "Helps publishers deliver personalized news digests on Telegram, answer reader questions using their own reporting, and manage contextual sponsorships with editorial control.",
+      "demonstrates": [
+        "Personalized news distribution",
+        "Evidence-based reader interactions",
+        "Editorial sponsorship workflows"
+      ]
+    },
     {
       "name": "XPoster",
       "url": "https://xposter.diegodella.ar/",
@@ -260,21 +273,21 @@
       ]
     },
     {
-      "name": "DecisionOS",
-      "url": "https://audience.diegodella.ar/",
-      "description": "A product-research system that uses synthetic focus groups to surface objections and define next experiments.",
+      "name": "PRICEB.TC",
+      "url": "https://priceb.tc/",
+      "description": "Creates live Bitcoin price widgets and transparent broadcast overlays with fiat conversion across more than 160 currencies.",
       "demonstrates": [
-        "Audience research",
-        "Product strategy"
+        "Live market data",
+        "Broadcast graphics"
       ]
     },
     {
-      "name": "Broadcast Control Room",
-      "url": "https://broadcast-planner.diegodella.ar/",
-      "description": "A broadcast operations product for planning, media preparation, schedule validation and protected browser playout.",
+      "name": "F1 Race Monitor",
+      "url": "https://github.com/diegodella1/f1-race-monitor",
+      "description": "A local-first race engineer for EA SPORTS F1 25, with live timing, strategy, race radio, and car health on a companion screen.",
       "demonstrates": [
-        "Editorial operations",
-        "Media automation"
+        "Live telemetry",
+        "Local-first companion UX"
       ]
     },
     {

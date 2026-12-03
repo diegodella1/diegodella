@@ -99,6 +99,7 @@ function llmsText() {
 
 ## Work
 
+- [Products](${baseUrl}products.html): Products, prototypes and commercial applications across editorial AI, broadcasting, research, productivity and audience experiences.
 - [Selected Work](${baseUrl}work.html): Case-study index for companies, products, and operating systems Diego helped build.
 - [Consulting](${baseUrl}consulting.html): Advisory work on media products, positioning, distribution, AI operations, and education. Fees by inquiry.
 - [Posta](${baseUrl}work-posta.html): Building an Argentine podcast company before the format became obvious in Latin America.

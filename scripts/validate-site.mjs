@@ -6,6 +6,7 @@ const root = path.resolve(import.meta.dirname, '../dist');
 const pages = fs.readdirSync(root).filter((name) => name.endsWith('.html')).sort();
 const requiredNav = [
   ['work.html', 'Work'],
+  ['products.html', 'Products'],
   ['essays.html', 'Writing'],
   ['thesis.html', 'Thesis'],
   ['about.html', 'About'],
@@ -736,22 +737,26 @@ if (!topBarNormalizer || /data-open-contact|Work with Diego/.test(topBarNormaliz
   fail('global.js', 'top bar must not promote or open the Work modal');
 }
 
-const aboutHtml = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
-const aboutMarkdown = fs.readFileSync(path.join(root, 'about.md'), 'utf8');
+const productsHtml = fs.readFileSync(path.join(root, 'products.html'), 'utf8');
+const productsMarkdown = fs.readFileSync(path.join(root, 'products.md'), 'utf8');
 for (const project of siteData.projects || []) {
   if (!project.name || !project.url || !project.description || !project.demonstrates?.length) {
     fail('site-data.json', 'each project needs a name, URL, description, and evidence categories');
     continue;
   }
-  if (!aboutHtml.includes(project.url)) fail('about.html', `missing project URL ${project.url}`);
-  if (!aboutMarkdown.includes(project.url)) fail('about.md', `missing project URL ${project.url}`);
+
 }
-for (const [file, source] of [['about.html', aboutHtml], ['about.md', aboutMarkdown]]) {
+const productCatalog = JSON.parse(fs.readFileSync(path.join(repository, 'src/data/products.json'), 'utf8'));
+for (const product of productCatalog.products) {
+  if (product.status === 'Paused' && product.website) fail('products.json', `${product.id}: paused products must not link to an offline site`);
+  if (product.website) {
+    if (!productsHtml.includes(product.website)) fail('products.html', `missing product URL ${product.website}`);
+    if (!productsMarkdown.includes(product.website)) fail('products.md', `missing product URL ${product.website}`);
+  }
+}
+for (const [file, source] of [['products.html', productsHtml], ['products.md', productsMarkdown]]) {
   if (!source.includes('https://teleprompter.diegodella.ar/')) {
     fail(file, 'missing telePRO project link');
-  }
-  if (!source.includes('https://broadcast-planner.diegodella.ar/')) {
-    fail(file, 'Broadcast Control Room must use the broadcast-planner URL');
   }
   if (!source.includes('https://lifearg.diegodella.ar/')) {
     fail(file, 'missing Life Match Argentina project link');

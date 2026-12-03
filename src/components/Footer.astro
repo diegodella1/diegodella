@@ -10,9 +10,10 @@ import PricebtcEmbed from './PricebtcEmbed.astro';
           <p>Diego Dell'Agostino · Media, Product &amp; AI · Argentina</p>
         </div>
       </div>
-      <div class="site-footer-nav">
-        <div class="site-footer-links site-footer-links-primary">
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-links site-footer-links-primary" aria-label="Explore">
           <a class="site-footer-link" href="work.html">Work</a>
+          <a class="site-footer-link" href="products.html">Products</a>
           <a class="site-footer-link" href="essays.html">Writing</a>
           <a class="site-footer-link" href="ai-media.html">AI &amp; Media</a>
           <a class="site-footer-link" href="about.html">About</a>
@@ -27,10 +28,11 @@ import PricebtcEmbed from './PricebtcEmbed.astro';
           <a class="site-footer-link" href="thesis.html">The idea</a>
           <a class="site-footer-link" href="series.html">Reading paths</a>
         </div>
-      </div>
+      </nav>
     </div>
-    <div class="site-footer-widget">
+    <details class="site-footer-widget">
+      <summary>Live Bitcoin price <span>Powered by PRICEB.TC</span></summary>
       <PricebtcEmbed />
-    </div>
+    </details>
   <div class="footer-bottom"><span>© {new Date().getFullYear()} Diego Dell'Agostino</span><span>Buenos Aires · UTC−3</span><a href="contact.html">Get in touch</a></div>
 </footer>

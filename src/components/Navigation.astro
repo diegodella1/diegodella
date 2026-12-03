@@ -1,11 +1,12 @@
 ---
 interface Props { active?: string }
 const path = Astro.url.pathname;
-const article = !['/', '/index.html','/work.html','/work-posta.html','/work-roxom.html','/about.html','/contact.html','/speaking.html','/consulting.html','/privacy.html','/media-kit.html','/developers.html'].includes(path);
+const article = !['/', '/index.html','/products.html','/work.html','/work-posta.html','/work-roxom.html','/about.html','/contact.html','/speaking.html','/consulting.html','/privacy.html','/media-kit.html','/developers.html'].includes(path);
 const links = [
   {href:'thesis.html',label:'Thesis',active:path==='/thesis.html'},
   {href:'essays.html',label:'Writing',active:article && path!=='/thesis.html'},
   {href:'work.html',label:'Work',active:path.startsWith('/work')},
+  {href:'products.html',label:'Products',active:path==='/products.html'},
   {href:'consulting.html',label:'Consulting',active:path==='/consulting.html'},
   {href:'about.html',label:'About',active:['/about.html','/speaking.html','/media-kit.html'].includes(path)}
 ];

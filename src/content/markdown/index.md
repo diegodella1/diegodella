@@ -2,7 +2,7 @@
 title: "Diego Dell'Agostino — Media, Product & AI"
 description: "{{bio.micro}}"
 canonical: "https://diegodella.ar/"
-last-updated: "2026-09-14"
+last-updated: "2026-12-03"
 ---
 
 # Diego Dell'Agostino
@@ -34,6 +34,7 @@ My current AI work applies that media experience to research, production, and di
 
 - Home: `https://diegodella.ar/`
 - About: `https://diegodella.ar/about.html`
+- Products: `https://diegodella.ar/products.html`
 - Work: `https://diegodella.ar/work.html`
 - Posta case study: `https://diegodella.ar/work-posta.html`
 - Roxom TV case study: `https://diegodella.ar/work-roxom.html`

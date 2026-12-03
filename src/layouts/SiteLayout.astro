@@ -1,6 +1,7 @@
 ---
 import presentation from '../data/presentation.json';
 import nuggets from '../data/nuggets.json';
+import { products } from '../lib/products';
 import { nuggetDescription } from '../lib/nuggets';
 import { siteData } from '../lib/site';
 interface Props { page: string; presentationKey?: string }
@@ -24,6 +25,7 @@ function resolve(value: any): any {
     if (value.article) return article?.[value.article as keyof typeof article];
     if (value.bio) return site.bios[value.bio as keyof typeof site.bios];
     if (value.person) return site.person[value.person as keyof typeof site.person];
+    if (value.products === 'items') return { '@type': 'ItemList', numberOfItems: products.length, itemListElement: products.map((product, index) => ({ '@type': 'ListItem', position: index + 1, name: product.name, url: `https://diegodella.ar/products.html#${product.id}` })) };
     if (value.nuggets === 'count') return nuggets.length;
     if (value.nuggets === 'description') return nuggetDescription;
     if (value.nuggets === 'items') return nuggets.map((nugget, index) => ({ '@type': 'ListItem', position: index + 1, name: nugget.title, description: nugget.insight }));
