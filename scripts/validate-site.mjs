@@ -5,11 +5,10 @@ const repository = path.resolve(import.meta.dirname, '..');
 const root = path.resolve(import.meta.dirname, '../dist');
 const pages = fs.readdirSync(root).filter((name) => name.endsWith('.html')).sort();
 const requiredNav = [
+  ['thesis.html', 'Thesis'],
+  ['essays.html', 'Writing'],
   ['work.html', 'Work'],
   ['products.html', 'Products'],
-  ['essays.html', 'Writing'],
-  ['thesis.html', 'Thesis'],
-  ['about.html', 'About'],
   ['consulting.html', 'Consulting'],
   ['contact.html', 'Get in touch']
 ];
@@ -32,7 +31,7 @@ const activeStylesheets = [
   'styles/editorial.css',
   'styles/components.css',
   'styles/shell.css',
-  'styles/theme-contract.css'
+  'styles/system.css'
 ];
 
 function count(source, pattern) {
@@ -587,18 +586,19 @@ for (const file of ['docs/api.md', 'docs/problems.md']) {
 }
 
 const globalCss = fs.readFileSync(path.join(root, 'global.css'), 'utf8');
-for (const requiredImport of [
-  'styles/legacy.css',
-  'styles/legacy-components.css',
-  'styles/tokens.css',
-  'styles/page-inline.css',
-  'styles/home.css',
-  'styles/editorial.css',
-  'styles/components.css',
-  'styles/shell.css',
-  'styles/theme-contract.css'
+if (/@import\s+url/i.test(globalCss)) {
+  fail('global.css', 'bundled global.css must not use @import waterfalls');
+}
+for (const requiredModule of [
+  '/* fonts.css */',
+  '/* tokens.css */',
+  '/* home.css */',
+  '/* components.css */',
+  '/* shell.css */',
+  '/* design.css */',
+  '/* system.css */'
 ]) {
-  if (!globalCss.includes(requiredImport)) fail('global.css', `missing layered import ${requiredImport}`);
+  if (!globalCss.includes(requiredModule)) fail('global.css', `missing bundled module ${requiredModule}`);
 }
 
 const tokensCss = fs.readFileSync(path.join(root, 'styles/tokens.css'), 'utf8');
@@ -708,11 +708,8 @@ for (const legacyStylesheet of ['styles/legacy.css', 'styles/legacy-components.c
 }
 
 const globalJs = fs.readFileSync(path.join(root, 'global.js'), 'utf8');
-if (!/document\.documentElement\.setAttribute\('data-theme', 'dark'\)/.test(globalJs)) {
-  fail('global.js', 'missing fixed dark runtime fallback');
-}
-if (/window\.NMTheme|themeToggle|data-theme-toggle|localStorage\.getItem\('theme'\)/.test(globalJs)) {
-  fail('global.js', 'obsolete theme switching runtime remains');
+if (!/data-theme/.test(globalJs) || !/themeToggle/.test(globalJs)) {
+  fail('global.js', 'missing dark-default theme toggle runtime');
 }
 if (!/<dialog class="contact-modal"/.test(globalJs) || !/\.showModal\(\)/.test(globalJs)) {
   fail('global.js', 'contact flow must use a native dialog');
@@ -731,10 +728,6 @@ if (!/document\.modelContext\s*\|\|\s*navigator\.modelContext/.test(globalJs)) {
 }
 for (const route of ['/work.html', '/work-posta.html', '/work-roxom.html', '/ai-media.html', '/speaking.html', '/media-kit.html', '/developers.html', '/contact.html', '/privacy.html']) {
   if (!globalJs.includes(route)) fail('global.js', `shared route context is missing ${route}`);
-}
-const topBarNormalizer = globalJs.match(/function normalizeTopBar\(\) \{([\s\S]*?)\n  \}/);
-if (!topBarNormalizer || /data-open-contact|Work with Diego/.test(topBarNormalizer[1])) {
-  fail('global.js', 'top bar must not promote or open the Work modal');
 }
 
 const productsHtml = fs.readFileSync(path.join(root, 'products.html'), 'utf8');

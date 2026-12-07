@@ -1,11 +1,34 @@
 ---
 import PublishedDate from './PublishedDate.astro';
 import { siteData, slugFromUrl } from '../lib/site';
-const article = (await siteData()).writing.find(entry => entry.slug === slugFromUrl(Astro.url));
+import { getArticleContext } from '../lib/writing';
+
+const slug = slugFromUrl(Astro.url);
+const article = (await siteData()).writing.find(entry => entry.slug === slug);
 if (!article) throw new Error(`Missing article: ${Astro.url.pathname}`);
+const context = await getArticleContext(slug);
+const series = context?.current.series;
+const readingMinutes = context?.current.readingMinutes ?? 5;
 ---
 <header class="article-header">
+  <nav class="site-breadcrumb" aria-label="Breadcrumb">
+    <ol class="site-breadcrumb-list">
+      <li><a href="index.html">Home</a></li>
+      <li aria-hidden="true" class="site-breadcrumb-sep">/</li>
+      <li><a href="essays.html">Writing</a></li>
+      <li aria-hidden="true" class="site-breadcrumb-sep">/</li>
+      <li aria-current="page" class="site-breadcrumb-current">{article.title}</li>
+    </ol>
+  </nav>
+  {series && (
+    <p class="article-series-meta">
+      <a href="essays.html#paths">{series.series.name}</a> · Part {String(series.position).padStart(2, '0')} of {String(series.total).padStart(2, '0')}
+    </p>
+  )}
   <h1>{article.title}</h1>
   <p class="article-deck">{article.description}</p>
-  <PublishedDate />
+  <div class="article-meta-row">
+    <PublishedDate />
+    <span class="article-reading-time" aria-label={`Estimated reading time: ${readingMinutes} minutes`}>· {readingMinutes} min read</span>
+  </div>
 </header>

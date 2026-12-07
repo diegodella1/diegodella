@@ -1,5 +1,5 @@
 <svg is:raw aria-hidden="true" style="width: 200px; height: auto; margin-bottom: 1.5rem;" viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
-        <style is:inline>
+        <style>
           @keyframes pathDraw { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
           @keyframes fragmentScatter1 { 0% { opacity: 1; transform: translate(0,0); } 100% { opacity: 0; transform: translate(12px, -8px); } }
           @keyframes fragmentScatter2 { 0% { opacity: 1; transform: translate(0,0); } 100% { opacity: 0; transform: translate(8px, 10px); } }
@@ -12,7 +12,7 @@
         <!-- Main path (dashed line drawing in) -->
         <line stroke="var(--ink)" stroke-dasharray="8 6" stroke-linecap="round" stroke-width="2" style="animation: pathDraw 2s ease-out forwards;" x1="10" x2="120" y1="80" y2="80"></line>
         <!-- Break point - short solid segment ending -->
-        <line stroke="var(--rule)" stroke-dasharray="15" stroke-dashoffset="15" stroke-linecap="round" stroke-width="2" style="animation: pathDraw 0.5s ease-out 1.6s forwards;" x1="120" x2="135" y1="80" y2="80"></line>
+        <line stroke="var(--rule)" stroke-dasharray="15" stroke-dashoffset="0" stroke-linecap="round" stroke-width="2" style="animation: pathDraw 0.5s ease-out 1.6s forwards;" x1="120" x2="135" y1="80" y2="80"></line>
         <!-- Scattered fragments (dots flying off) -->
         <circle cx="142" cy="78" fill="var(--muted)" r="2" style="animation: fragmentScatter1 1.5s ease-out 2s both;"></circle>
         <circle cx="148" cy="83" fill="var(--muted)" r="1.5" style="animation: fragmentScatter2 1.5s ease-out 2.1s both;"></circle>

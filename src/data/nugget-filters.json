@@ -1,46 +1,13 @@
 [
-  {
-    "source": "all",
-    "label": "All"
-  },
-  {
-    "source": "foundation",
-    "label": "Foundation"
-  },
-  {
-    "source": "cmoi",
-    "label": "CMI"
-  },
-  {
-    "source": "cax",
-    "label": "CAX"
-  },
-  {
-    "source": "ob",
-    "label": "OB"
-  },
-  {
-    "source": "lhi",
-    "label": "LHI"
-  },
-  {
-    "source": "lmm",
-    "label": "LMM"
-  },
-  {
-    "source": "gc",
-    "label": "GC"
-  },
-  {
-    "source": "ls",
-    "label": "LS"
-  },
-  {
-    "source": "ayp",
-    "label": "AYP"
-  },
-  {
-    "source": "essays",
-    "label": "Essays"
-  }
+  { "source": "all", "label": "All" },
+  { "source": "foundation", "label": "Foundations" },
+  { "source": "cmoi", "label": "Pre-search intent" },
+  { "source": "cax", "label": "Constitutive arc" },
+  { "source": "ob", "label": "Visibility & bias" },
+  { "source": "lhi", "label": "Human impression" },
+  { "source": "lmm", "label": "Manual moments" },
+  { "source": "gc", "label": "Contraction" },
+  { "source": "ls", "label": "Scarcity" },
+  { "source": "ayp", "label": "After you post" },
+  { "source": "essays", "label": "Essays" }
 ]

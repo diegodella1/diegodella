@@ -38,6 +38,12 @@ const head = config.head.map(resolve);
 <!DOCTYPE html>
 <html {...config.html}>
   <head>
+    <link rel="preload" href="/fonts/0b86590d9958.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/98a0d4ac28a1.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/cc27b3047125.woff2" as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      (function(){try{var s=localStorage.getItem('dd-theme');var t=(s==='light'||s==='dark')?s:'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
     {head.map((node: any) => {
       const Tag = node.tag;
       return node.tag === 'script'

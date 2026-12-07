@@ -1,11 +1,11 @@
 :root {
-  /* Approved reference: obsidian, orange and lime. */
+  /* Default: Narrative Mechanics Obsidian (dark). */
   --font-display: "Syne", sans-serif;
   --font-body: "Space Grotesk", sans-serif;
   --font-code: "JetBrains Mono", monospace;
   --lime: #d4f028;
   --panel-border: #35333d;
-  --theme-ink: #ffffff;
+  --theme-ink: #f4f4f7;
   --theme-ink-2: #d4d4db;
   --theme-ink-3: #a2a1ab;
   --theme-paper: #0a0a0d;
@@ -52,11 +52,11 @@
   --red: var(--theme-red);
   --blue: var(--theme-accent);
   --muted: var(--theme-muted);
-  --rule: var(--theme-ink);
-  --border: var(--theme-ink);
+  --rule: var(--panel-border);
+  --border: var(--panel-border);
   --border-light: var(--theme-border-light);
-  --nav-bg: var(--theme-paper);
-  --nav-bg-mobile: var(--theme-paper);
+  --nav-bg: rgba(7, 7, 9, 0.94);
+  --nav-bg-mobile: var(--theme-paper-2);
   --control-bg: var(--theme-control-bg);
   --control-fg: var(--theme-ink);
   --control-primary-bg: var(--theme-control-primary-bg);
@@ -81,7 +81,7 @@
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
-  --content-wide: 80rem;
+  --content-wide: 75rem;
   --content-reading: 68ch;
   --z-dropdown: 30;
   --z-sticky: 40;
@@ -91,4 +91,36 @@
   --z-tooltip: 110;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  /* Optional Warm Paper reading theme (WCAG AA/AAA calibrated). */
+  --lime: #1f6b1f;
+  --panel-border: #d6d1c4;
+  --theme-ink: #141418;
+  --theme-ink-2: #2d2d35;
+  --theme-ink-3: #52515c;
+  --theme-paper: #f7f5f0;
+  --theme-paper-2: #efece4;
+  --theme-paper-3: #e7e3d9;
+  --theme-surface-1: #ffffff;
+  --theme-surface-2: #efece4;
+  --theme-surface-accent: #fae8de;
+  --theme-accent: #c93d00;
+  --theme-accent-hover: #a53200;
+  --theme-accent-light: #fae8de;
+  --theme-yellow: #1f6b1f;
+  --theme-highlight: #f5e6dc;
+  --theme-red: #b3261e;
+  --theme-muted: #52515c;
+  --theme-border-light: #8c877c;
+  --theme-control-bg: #ffffff;
+  --theme-control-primary-bg: #141418;
+  --theme-control-primary-fg: #f7f5f0;
+  --theme-control-accent-fg: #ffffff;
+  --theme-on-accent: #ffffff;
+  --focus-ring: #c93d00;
+  --nav-bg: rgba(247, 245, 240, 0.94);
+  --nav-bg-mobile: #ffffff;
+  color-scheme: light;
 }

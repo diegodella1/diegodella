@@ -105,7 +105,7 @@ body .skip-link { background:var(--lime); color:#070709; }
  body .nm-two-col { padding:32px 0; }
  body .site-footer-title { font-size:clamp(2rem,9vw,3rem); }
 }
-@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation-duration:0.01ms; animation-iteration-count:1; transition-duration:0.01ms; scroll-behavior:auto; } }
 @media(forced-colors:active) { .gradient-text { background:none; -webkit-text-fill-color:CanvasText; color:CanvasText; } }
 @media print { body .nav,body .contact-modal,.home-actions { display:none; } body { padding-top:0; } }
 

@@ -1,22 +1,37 @@
 ---
 interface Props { active?: string }
 const path = Astro.url.pathname;
-const article = !['/', '/index.html','/products.html','/work.html','/work-posta.html','/work-roxom.html','/about.html','/contact.html','/speaking.html','/consulting.html','/privacy.html','/media-kit.html','/developers.html'].includes(path);
+const nonWritingRoutes = new Set([
+  '/', '/index.html',
+  '/thesis.html',
+  '/work.html', '/work-posta.html', '/work-roxom.html', '/ai-media.html',
+  '/products.html',
+  '/consulting.html',
+  '/about.html', '/speaking.html', '/media-kit.html',
+  '/contact.html', '/developers.html', '/privacy.html',
+  '/404.html', '/404'
+]);
+const isWriting = !nonWritingRoutes.has(path) && path !== '/thesis.html';
 const links = [
-  {href:'thesis.html',label:'Thesis',active:path==='/thesis.html'},
-  {href:'essays.html',label:'Writing',active:article && path!=='/thesis.html'},
-  {href:'work.html',label:'Work',active:path.startsWith('/work')},
-  {href:'products.html',label:'Products',active:path==='/products.html'},
-  {href:'consulting.html',label:'Consulting',active:path==='/consulting.html'},
-  {href:'about.html',label:'About',active:['/about.html','/speaking.html','/media-kit.html'].includes(path)}
+  { href: 'thesis.html', label: 'Thesis', active: path === '/thesis.html' },
+  { href: 'essays.html', label: 'Writing', active: isWriting },
+  { href: 'work.html', label: 'Work', active: path.startsWith('/work') || path === '/ai-media.html' },
+  { href: 'products.html', label: 'Products', active: path === '/products.html' },
+  { href: 'consulting.html', label: 'Consulting', active: path === '/consulting.html' },
 ];
 ---
 <nav aria-label="Primary navigation" class="nav" data-server-active>
   <div class="nav-inner">
     <a aria-label="Diego Dell'Agostino — Home" class="nav-brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>Diego Dell'Agostino</a>
-    <button aria-controls="navLinks" aria-expanded="false" aria-label="Menu" class="nav-btn nav-toggle" id="navToggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+    <div class="nav-mobile-controls">
+      <button type="button" class="nav-btn theme-toggle" id="themeToggle" aria-label="Switch to light reading mode" aria-pressed="false" title="Toggle reading theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+      </button>
+      <button type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Menu" class="nav-btn nav-toggle" id="navToggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+    </div>
     <div aria-label="Primary sections" class="nav-links" id="navLinks">
-      {links.map(link=><a class:list={['nav-link',{active:link.active}]} aria-current={link.active?'page':undefined} href={link.href}>{link.label}</a>)}
+      {links.map(link => <a class:list={['nav-link', { active: link.active }]} aria-current={link.active ? 'page' : undefined} href={link.href}>{link.label}</a>)}
       <a class="nav-link nav-contact" href="contact.html" data-open-contact data-contact-mode="conversation">Get in touch</a>
     </div>
   </div>

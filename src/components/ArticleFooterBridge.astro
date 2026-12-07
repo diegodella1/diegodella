@@ -1,0 +1,55 @@
+---
+import { slugFromUrl } from '../lib/site';
+import { getArticleContext } from '../lib/writing';
+
+const slug = slugFromUrl(Astro.url);
+const context = await getArticleContext(slug);
+---
+{context && (
+  <section class="article-bridge" aria-label="Continue reading and get in touch">
+    {(context.prev || context.next) && (
+      <nav class="article-series-nav" aria-label="Series navigation">
+        {context.prev ? (
+          <a class="article-bridge-card" href={context.prev.href}>
+            <span class="article-bridge-label">Previous in {context.current.series?.series.name}</span>
+            <strong>{context.prev.title}</strong>
+            <span class="article-bridge-meta">{context.prev.readingMinutes} min read</span>
+          </a>
+        ) : <div aria-hidden="true" />}
+        {context.next && (
+          <a class="article-bridge-card article-bridge-card-next" href={context.next.href}>
+            <span class="article-bridge-label">Next in {context.current.series?.series.name}</span>
+            <strong>{context.next.title}</strong>
+            <span class="article-bridge-meta">{context.next.readingMinutes} min read</span>
+          </a>
+        )}
+      </nav>
+    )}
+
+    {context.related.length > 0 && (
+      <div class="article-related-block">
+        <h2 class="article-bridge-heading">Related reading</h2>
+        <div class="article-related-grid">
+          {context.related.map(item => (
+            <a class="article-bridge-card" href={item.href}>
+              <span class="article-bridge-label">{item.label} · {item.readingMinutes} min read</span>
+              <strong>{item.title}</strong>
+              <p>{item.description}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <aside class="article-cta-band" aria-label="Work with Diego">
+      <div class="article-cta-copy">
+        <h2>Working through this problem?</h2>
+        <p>Tell me what you are building or where the market is misreading it. I work in English and Spanish with founders, media leaders, and product teams.</p>
+      </div>
+      <div class="article-cta-actions">
+        <a class="btn btn-primary" href="contact.html" data-open-contact data-contact-mode="conversation">Start a conversation</a>
+        <a class="btn btn-secondary" href="contact.html" data-open-contact data-contact-mode="updates">Request occasional updates</a>
+      </div>
+    </aside>
+  </section>
+)}

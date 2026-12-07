@@ -3,47 +3,138 @@ import WritingGroup from "../components/WritingGroup.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import Footer from "../components/Footer.astro";
 import Navigation from "../components/Navigation.astro";
+import { getAllWriting, WRITING_SERIES } from "../lib/writing";
 
+const allWriting = await getAllWriting();
+const bySlug = new Map(allWriting.map(item => [item.slug, item]));
+const totalCount = allWriting.length;
 ---
 <SiteLayout page="essays">
 <a href="#main-content" class="skip-link">Skip to content</a>
-<div class="top-bar"><span>Writing</span><span>Media · Product · Marketing · Content · Communities · AI</span></div>
 <Navigation />
 <main id="main-content">
-<header class="nm-page-hero">
-<p class="nm-page-label">Writing</p>
-<h1>Essays &amp; frameworks</h1>
-<p>Choose a topic below, or follow a reading path through the essays on media, products, AI, and trust.</p>
-</header>
-<section class="nm-page-main">
-<div class="library-filter" aria-label="Filter essays by topic">
-<div class="library-filter-buttons"> <button type="button" data-essay-filter="all" aria-pressed="true">All</button> <button type="button" data-essay-filter="product-clarity" aria-pressed="false">Product clarity</button> <button type="button" data-essay-filter="ai-trust" aria-pressed="false">AI &amp; trust</button> <button type="button" data-essay-filter="distribution" aria-pressed="false">Distribution</button> <button type="button" data-essay-filter="operating-systems" aria-pressed="false">Operating systems</button> </div>
-</div>
-<div class="nm-two-col">
-<h2>Start from the work.</h2>
-<div class="nm-ledger">
-          <a href="ai-media.html"><span class="nm-page-label">Topic hub</span><strong>AI-Native Media</strong><p>The working thesis behind agents, interfaces, workflows, operations, and mediated discovery.</p></a>
-          <a href="work-roxom.html"><span class="nm-page-label">Operational proof</span><strong>Building a 24/7 global media operation</strong><p>What continuous live media exposes about state, handoffs, automation, and recovery.</p></a>
-          <a href="work-posta.html"><span class="nm-page-label">Historical proof</span><strong>Building Posta</strong><p>What an earlier format transition taught me about products, distribution, and company building.</p></a>
-        </div>
-</div>
-<div class="nm-two-col" data-essay-group="">
-<h2>Product clarity and narrative mechanics</h2>
-<div class="nm-ledger"><WritingGroup group={0} /></div>
-</div>
-<div class="nm-two-col" data-essay-group="">
-<h2>AI, filters, and trust</h2>
-<div class="nm-ledger"><WritingGroup group={1} /></div>
-</div>
-<div class="nm-two-col" data-essay-group="">
-<h2>Automation, scarcity, and agency</h2>
-<div class="nm-ledger"><WritingGroup group={2} /></div>
-</div>
-<div class="nm-two-col" data-essay-group="">
-<h2>Fragments, notes, and active work</h2>
-<div class="nm-ledger"><WritingGroup group={3} /></div>
-</div>
-</section>
+  <header class="nm-page-hero">
+    <h1>Writing &amp; frameworks</h1>
+    <p>Start from the problem you are facing, follow a numbered reading path, or search all {totalCount} essays and frameworks.</p>
+  </header>
+
+  <section class="nm-page-main">
+    <div class="nm-two-col" id="start">
+      <h2>Start from your problem</h2>
+      <div class="nm-ledger">
+        <a href="paper-05.html">
+          <span class="nm-page-label">Product launch · {bySlug.get('paper-05')?.readingMinutes} min read</span>
+          <strong>My product is good, but the market isn't getting it</strong>
+          <p>Start with <em>Launching Into Noise</em> — why distribution fails before anyone compares features.</p>
+        </a>
+        <a href="occlusion-bias.html">
+          <span class="nm-page-label">AI &amp; discovery · {bySlug.get('occlusion-bias')?.readingMinutes} min read</span>
+          <strong>AI and feeds are mediating how people find and trust us</strong>
+          <p>Start with <em>Occlusion Bias</em> — what distribution metrics miss and why readers return to a source.</p>
+        </a>
+        <a href="thesis.html">
+          <span class="nm-page-label">Core thesis · {bySlug.get('thesis')?.readingMinutes} min read</span>
+          <strong>I want the whole argument in one place first</strong>
+          <p>Start with <em>The Continuous Moment of Intent</em> — the central model behind Narrative Mechanics.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="nm-two-col" id="paths">
+      <h2>Numbered reading paths</h2>
+      <div class="writing-paths-grid">
+        {WRITING_SERIES.map(series => (
+          <div class="writing-path-card">
+            <h3>{series.name}</h3>
+            <p class="writing-path-desc">{series.description}</p>
+            <ol class="writing-path-list">
+              {series.slugs.map((slug, idx) => {
+                const item = bySlug.get(slug);
+                return item ? (
+                  <li>
+                    <a href={item.href}>
+                      <span class="path-num">{String(idx + 1).padStart(2, '0')}</span>
+                      <span class="path-title">{item.title}</span>
+                      <span class="path-meta">{item.readingMinutes} min</span>
+                    </a>
+                  </li>
+                ) : null;
+              })}
+            </ol>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <div class="library-filter" id="browse" aria-label="Filter and search writing">
+      <div class="library-search-row">
+        <label class="sr-only" for="essaySearch">Search essays and frameworks</label>
+        <input
+          type="search"
+          id="essaySearch"
+          class="library-search-input"
+          placeholder="Search essays, concepts, or topics…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="library-filter-buttons" role="group" aria-label="Filter by topic">
+        <button type="button" data-essay-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-essay-filter="product-clarity" aria-pressed="false">Product clarity</button>
+        <button type="button" data-essay-filter="ai-trust" aria-pressed="false">AI &amp; trust</button>
+        <button type="button" data-essay-filter="distribution" aria-pressed="false">Distribution</button>
+        <button type="button" data-essay-filter="operating-systems" aria-pressed="false">Operating systems</button>
+      </div>
+      <p class="library-filter-status" role="status" aria-live="polite">Showing all {totalCount} essays and frameworks.</p>
+    </div>
+
+    <div class="nm-two-col" data-essay-group="" id="frameworks">
+      <h2>Product clarity and core frameworks</h2>
+      <div class="nm-ledger"><WritingGroup group={0} /></div>
+    </div>
+
+    <div class="nm-two-col" data-essay-group="">
+      <h2>AI, filters, and trust</h2>
+      <div class="nm-ledger"><WritingGroup group={1} /></div>
+    </div>
+
+    <div class="nm-two-col" data-essay-group="">
+      <h2>Automation, scarcity, and agency</h2>
+      <div class="nm-ledger"><WritingGroup group={2} /></div>
+    </div>
+
+    <div class="nm-two-col" data-essay-group="" id="notes">
+      <h2>Glossary, nuggets, and active notes</h2>
+      <div class="nm-ledger">
+        <a href="concepts.html" data-topics="product-clarity ai-trust distribution operating-systems" data-search="concepts glossary definitions cmi occlusion bias origin gravity">
+          <span class="nm-page-label">Glossary</span>
+          <strong>Core Concepts &amp; Definitions</strong>
+          <p>Plain-language definitions of the recurring models across the corpus, with when to use each one.</p>
+        </a>
+        <WritingGroup group={3} />
+        <a href="archive.html" data-topics="product-clarity ai-trust distribution operating-systems" data-search="complete archive index">
+          <span class="nm-page-label">Index</span>
+          <strong>Complete Archive</strong>
+          <p>Full chronological and thematic index of the library.</p>
+        </a>
+        <a href="frameworks.html" data-topics="product-clarity distribution" data-search="frameworks overview models">
+          <span class="nm-page-label">Overview</span>
+          <strong>Frameworks Overview</strong>
+          <p>Compact overview of the four core models and the builder sequence.</p>
+        </a>
+      </div>
+    </div>
+
+    <aside class="article-cta-band" aria-label="Work with Diego">
+      <div class="article-cta-copy">
+        <h2>Working through one of these problems?</h2>
+        <p>I advise founders, media leaders, and product teams on positioning, product clarity, and AI-native editorial operations.</p>
+      </div>
+      <div class="article-cta-actions">
+        <a class="btn btn-primary" href="contact.html" data-open-contact data-contact-mode="conversation">Start a conversation</a>
+        <a class="btn btn-secondary" href="consulting.html">See how I advise</a>
+      </div>
+    </aside>
+  </section>
 </main>
 <Footer />
 </SiteLayout>

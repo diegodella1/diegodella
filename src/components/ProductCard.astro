@@ -29,8 +29,8 @@ const hasSource = Boolean(product.source);
     </dl>
   </details>
   <div class="product-links" aria-label={`${product.name} links`}>
-    {product.website && <a class="product-link-primary" href={product.website} target="_blank" rel="noopener noreferrer">Visit product <span aria-hidden="true">↗</span><span class="sr-only">: {product.name}</span></a>}
-    {product.source && <a href={product.source} target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span><span class="sr-only">: {product.name}</span></a>}
-    <a class="product-link-discuss" href="contact.html" data-open-contact data-contact-mode="conversation">Discuss an application<span class="sr-only">: {product.name}</span></a>
+    {product.website && <a class="product-link-primary" href={product.website} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${product.name}`}>Visit product <span aria-hidden="true">↗</span></a>}
+    {product.source && <a href={product.source} target="_blank" rel="noopener noreferrer" aria-label={`View source for ${product.name}`}>View source <span aria-hidden="true">↗</span></a>}
+    <a class="product-link-discuss" href="contact.html" data-open-contact data-contact-mode="conversation" aria-label={`Discuss an application of ${product.name}`}>Discuss an application</a>
   </div>
 </article>
