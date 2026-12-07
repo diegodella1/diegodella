@@ -88,7 +88,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -102,7 +102,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -288,7 +288,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -374,7 +374,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -551,7 +551,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -630,7 +630,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -930,7 +930,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -1024,7 +1024,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/already-decided-1.js"
@@ -1163,7 +1163,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -1286,7 +1286,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -1558,7 +1558,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -1670,7 +1670,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -1923,7 +1923,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -2012,7 +2012,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -2092,7 +2092,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -2270,7 +2270,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -2359,7 +2359,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -2531,7 +2531,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -2708,7 +2708,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -2783,7 +2783,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -2927,7 +2927,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -3042,7 +3042,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -3258,7 +3258,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -3327,7 +3327,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -3504,7 +3504,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -3572,7 +3572,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -3791,7 +3791,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -3866,7 +3866,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -4077,7 +4077,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -4169,7 +4169,7 @@
         "src": "page-scripts/nuggets-3.js"
       },
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/nuggets-5.js"
@@ -4451,7 +4451,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -4563,7 +4563,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -4861,7 +4861,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -4955,7 +4955,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/origin-gravity-1.js"
@@ -5239,7 +5239,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -5351,7 +5351,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -5632,7 +5632,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -5744,7 +5744,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -6025,7 +6025,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -6137,7 +6137,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -6418,7 +6418,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -6530,7 +6530,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -6811,7 +6811,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -6923,7 +6923,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -7204,7 +7204,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -7316,7 +7316,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -7396,7 +7396,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -7574,7 +7574,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -7793,7 +7793,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -7868,7 +7868,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -8045,7 +8045,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -8113,7 +8113,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -8411,7 +8411,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -8505,7 +8505,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/the-empty-room-1.js"
@@ -8804,7 +8804,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -8898,7 +8898,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/the-great-contraction-1.js"
@@ -9173,7 +9173,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -9285,7 +9285,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -9555,7 +9555,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -9667,7 +9667,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -9967,7 +9967,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -10061,7 +10061,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/the-last-scarcity-1.js"
@@ -10362,7 +10362,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -10456,7 +10456,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/the-proxy-self-1.js"
@@ -10759,7 +10759,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -10853,7 +10853,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/the-rhyme-1.js"
@@ -11128,7 +11128,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -11240,7 +11240,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -11538,7 +11538,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -11632,7 +11632,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/the-trust-collapse-1.js"
@@ -11914,7 +11914,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -12026,7 +12026,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -12296,7 +12296,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -12408,7 +12408,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/unfinished-arguments-1.js"
@@ -12588,7 +12588,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -12669,7 +12669,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -12846,7 +12846,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -12927,7 +12927,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -13104,7 +13104,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -13189,7 +13189,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -13487,7 +13487,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -13581,7 +13581,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/writing-for-the-filter-1.js"
@@ -13863,7 +13863,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -13975,7 +13975,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       },
       {
         "src": "page-scripts/zmox-1.js"
@@ -14155,7 +14155,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -14223,7 +14223,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   },
@@ -14400,7 +14400,7 @@
         "tag": "link",
         "attrs": {
           "rel": "stylesheet",
-          "href": "global.css?v=20261102filters1"
+          "href": "global.css?v=20261207ui1"
         },
         "text": ""
       },
@@ -14489,7 +14489,7 @@
     ],
     "scripts": [
       {
-        "src": "global.js?v=20260914edit1"
+        "src": "global.js?v=20261207ui1"
       }
     ]
   }
